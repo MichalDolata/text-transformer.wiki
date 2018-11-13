@@ -1,0 +1,2 @@
+- Refactor kodu
+- Wykorzystywać więcej funkcjonalonści GitHuba, np. przypisywać Issue do Pull requestów
