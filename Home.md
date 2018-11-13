@@ -1,1 +1,1 @@
-Welcome to the text-transformer wiki!
+[Lista akcji do podjęcia w sprincie #2](https://github.com/MichalDolata/text-transformer/wiki/Lista-akcji-do-podj%C4%99cia-w-sprincie-%232)
