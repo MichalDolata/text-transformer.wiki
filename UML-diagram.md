@@ -1,0 +1,1 @@
+![UML diagram](https://github.com/MichalDolata/text-transformer/blob/UML-diagram/Diagram.png)
